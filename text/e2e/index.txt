@@ -1,0 +1,18 @@
+SOURCE: e2e/index.html
+
+# End-to-End Tests
+CloudNativePG is automatically tested after each
+commit via a suite of
+End-to-end (E2E) tests
+(or integration tests)
+which ensure that the operator correctly deploys and manages PostgreSQL
+clusters.
+Kubernetes versions 1.27 through 1.32, and PostgreSQL versions 13 through 17,
+are tested for each commit, helping detect bugs at an early stage of the
+development process.
+For each tested version of Kubernetes and PostgreSQL, a Kubernetes
+cluster is created using
+kind (https://kind.sigs.k8s.io/)
+, run on the GitHub
+Actions platform,
+and the following suite of E2E tests are performed on that cluster:

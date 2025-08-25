@@ -1,0 +1,4 @@
+SOURCE: release_notes/index.html
+
+Copyright © CloudNativePG a Series of LF Projects, LLC
+Built with
